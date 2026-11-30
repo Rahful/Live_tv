@@ -544,7 +544,7 @@ http://103.69.151.144:8080/hls/13-mytv/playlist.m3u8
 #EXTINF:-1 tvg-id="38" tvg-name="SOMOY TV HD" tvg-logo="https://i.postimg.cc/bYCgM3dF/Somoy-TV.jpg" group-title="Jadoo",SOMOY TV HD
 http://103.69.151.144:8080/hls/17-somoy/playlist.m3u8
 #EXTINF:-1 tvg-id="247000" tvg-name="Independent TV " tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1778087037971.png" group-title="Jadoo",Independent TV
-http://103.69.151.144:8080/hls/18-independent/0_1/index.m3u8
+http://103.69.151.144:8080/hls/18-independent/playlist.m3u8
 #EXTINF:-1 tvg-id="45" tvg-name="MAASRANGA TV HD" tvg-logo="https://i.postimg.cc/596kS6mM/MAASRANGA-TV-HD.jpg" group-title="Jadoo",MAASRANGA TV HD
 http://103.69.151.144:8080/hls/19-maasranga/playlist.m3u8
 #EXTINF:-1 tvg-id="40" tvg-name="CHANNEL 24" tvg-logo="https://i.postimg.cc/wv9FKrhQ/Channel-24.jpg" group-title="Jadoo",CHANNEL 24
@@ -580,15 +580,15 @@ http://103.69.151.144:8080/hls/53-ngc/0_1/index.m3u8
 http://103.69.151.144:8080/hls/70-tlc/0_1/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ02v38VXmlrqWYg3wKi5YbQhWwUeqB_1vyKvlukDT3uQ&s=10" group-title="Jadoo",Sony PIX
-http://103.69.151.144:8080/hls/73-sonypix/0_1/index.m3u8
+http://103.69.151.144:8080/hls/73-sonypix/playlist.m3u8
 #EXTINF:-1 tvg-id="50" tvg-name="SONY MAX HD" tvg-logo="https://i.postimg.cc/vZmZNfHd/Sony-Max-HD.jpg" group-title="Jadoo",SONY MAX HD
-http://103.69.151.144:8080/hls/67-sonymax/0_1/index.m3u8
+http://103.69.151.144:8080/hls/67-sonymax/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMG24VvR0x9eCYMwkZ_ClHEz2ZhrWy2MZc8kX-qVS9&s=10"  group-title="Jadoo",Zee Cinema HD
 http://103.69.151.144:8080/hls/75-zeecinema/0_1/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcdey_Ek3Xc9okKopf2G0BDtSXqalsOUSTwTTJw-KFIA&s=10" group-title="Jadoo", AXN
-http://103.69.151.144:8080/hls/54-axn/0_1/index.m3u8?tkn=2660503372
+http://103.69.151.144:8080/hls/54-axn/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXFc8F75nJ7-BahSspim5j0Lv8Hkso0K1kCo3X9b2Yrg&s=10" group-title="Jadoo",ARY Digital
-http://103.69.151.144:8080/hls/62-arydigital/0_1/index.m3u8
+http://103.69.151.144:8080/hls/62-arydigital/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHLx_6cIK3BjsB2zpLwWjt1o9NZd3j4iGgUKg2GhC1Ew&s=10" group-title="Jadoo", Zing
 http://103.69.151.144:8080/hls/78-zing/0_1/index.m3u8
 
