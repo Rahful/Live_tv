@@ -1,0 +1,319 @@
+#EXTM3U
+#EXTINF:-1 group-title="New",BTV National HD
+http://103.35.108.249:8080/live/ontest1/ontest1/1.ts
+#EXTINF:-1 group-title="New", ATN BANGLA
+http://103.35.108.249:8080/live/ontest1/ontest1/2.ts
+#EXTINF:-1 group-title="New",BTV CHATTAGRAM
+http://103.35.108.249:8080/live/ontest1/ontest1/3.ts
+#EXTINF:-1 group-title="New",CHANNEL I HD
+http://103.35.108.249:8080/live/ontest1/ontest1/4.ts
+#EXTINF:-1 group-title="New",EKUSHEY TV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/5.ts
+#EXTINF:-1 group-title="New",NTV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/6.ts
+#EXTINF:-1 group-title="New",RTV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/7.ts
+#EXTINF:-1 group-title="New",BOISHAKHI TV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/8.ts
+#EXTINF:-1 group-title="New",BANGLA VISION
+http://103.35.108.249:8080/live/ontest1/ontest1/9.ts
+#EXTINF:-1 group-title="New",DESH TV
+http://103.35.108.249:8080/live/ontest1/ontest1/10.ts
+#EXTINF:-1 group-title="New",MYTV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/11.ts
+#EXTINF:-1 group-title="New",ATN NEWS HD
+http://103.35.108.249:8080/live/ontest1/ontest1/12.ts
+#EXTINF:-1 group-title="New",MOHONA TV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/13.ts
+#EXTINF:-1 group-title="New",SOMOY TV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/14.ts
+#EXTINF:-1 group-title="New",INDEPENDENT HD
+http://103.35.108.249:8080/live/ontest1/ontest1/15.ts
+#EXTINF:-1 group-title="New",CHANNEL 24 HD
+http://103.35.108.249:8080/live/ontest1/ontest1/16.ts
+#EXTINF:-1 group-title="New",GAZI TV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/17.ts
+#EXTINF:-1 group-title="New",EKATTOR TV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/18.ts
+#EXTINF:-1 group-title="New",ASIAN TV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/19.ts
+#EXTINF:-1 group-title="New",SATV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/20.ts
+#EXTINF:-1 group-title="New",JAMUNA TV
+http://103.35.108.249:8080/live/ontest1/ontest1/21.ts
+#EXTINF:-1 group-title="New",DEEPTO TV
+http://103.35.108.249:8080/live/ontest1/ontest1/22.ts
+#EXTINF:-1 group-title="New",DBC NEWS HD
+http://103.35.108.249:8080/live/ontest1/ontest1/23.ts
+#EXTINF:-1 group-title="New",NEWS 24 HD
+http://103.35.108.249:8080/live/ontest1/ontest1/24.ts
+#EXTINF:-1 group-title="New",BANGLA TV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/25.ts
+#EXTINF:-1 group-title="New",DURONTO TV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/26.ts
+#EXTINF:-1 group-title="New",NAGORIK TV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/27.ts
+#EXTINF:-1 group-title="New",ANANDA TV
+http://103.35.108.249:8080/live/ontest1/ontest1/28.ts
+#EXTINF:-1 group-title="New",EKHON TV
+http://103.35.108.249:8080/live/ontest1/ontest1/29.ts
+#EXTINF:-1 group-title="New",MAASRANGA TV
+http://103.35.108.249:8080/live/ontest1/ontest1/30.ts
+#EXTINF:-1 group-title="New",STAR JALSHA HD
+http://103.35.108.249:8080/live/ontest1/ontest1/31.ts
+#EXTINF:-1 group-title="New",ZEE BANGLA HD
+http://103.35.108.249:8080/live/ontest1/ontest1/32.ts
+#EXTINF:-1 group-title="New",COLORS Bangla HD
+http://103.35.108.249:8080/live/ontest1/ontest1/33.ts
+#EXTINF:-1 group-title="New",SONY ATTH
+http://103.35.108.249:8080/live/ontest1/ontest1/34.ts
+#EXTINF:-1 group-title="New",SUN BANGLA HD
+http://103.35.108.249:8080/live/ontest1/ontest1/35.ts
+#EXTINF:-1 group-title="New",ENTER 10 BANGLA
+http://103.35.108.249:8080/live/ontest1/ontest1/36.ts
+#EXTINF:-1 group-title="New",KHUSHBOO
+http://103.35.108.249:8080/live/ontest1/ontest1/37.ts
+#EXTINF:-1 group-title="New",JALSHA MOVIES HD
+http://103.35.108.249:8080/live/ontest1/ontest1/38.ts
+#EXTINF:-1 group-title="New",ZEE BANGALA CINEMA
+http://103.35.108.249:8080/live/ontest1/ontest1/39.ts
+#EXTINF:-1 group-title="New",STAR PLUS HD
+http://103.35.108.249:8080/live/ontest1/ontest1/40.ts
+#EXTINF:-1 group-title="New",SONY HD
+http://103.35.108.249:8080/live/ontest1/ontest1/41.ts
+#EXTINF:-1 group-title="New",ZEE TV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/42.ts
+#EXTINF:-1 group-title="New",COLORS HD
+http://103.35.108.249:8080/live/ontest1/ontest1/43.ts
+#EXTINF:-1 group-title="New",STAR BHARAT HD
+http://103.35.108.249:8080/live/ontest1/ontest1/44.ts
+#EXTINF:-1 group-title="New",& TV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/45.ts
+#EXTINF:-1 group-title="New",ARY DIGITAL HD
+http://103.35.108.249:8080/live/ontest1/ontest1/46.ts
+#EXTINF:-1 group-title="New",STAR GOLD HD
+http://103.35.108.249:8080/live/ontest1/ontest1/47.ts
+#EXTINF:-1 group-title="New",ZEE CINEMA HD
+http://103.35.108.249:8080/live/ontest1/ontest1/48.ts
+#EXTINF:-1 group-title="New",& PICTURE HD
+http://103.35.108.249:8080/live/ontest1/ontest1/49.ts
+#EXTINF:-1 group-title="New",SONY MAX HD
+http://103.35.108.249:8080/live/ontest1/ontest1/50.ts
+#EXTINF:-1 group-title="New",COLORS CINEPLEX HD
+http://103.35.108.249:8080/live/ontest1/ontest1/51.ts
+#EXTINF:-1 group-title="New",STAR GOLD 2 HD
+http://103.35.108.249:8080/live/ontest1/ontest1/52.ts
+#EXTINF:-1 group-title="New",STAR GOLD SEL HD
+http://103.35.108.249:8080/live/ontest1/ontest1/53.ts
+#EXTINF:-1 group-title="New",T SPORTS HD
+http://103.35.108.249:8080/live/ontest1/ontest1/54.ts
+#EXTINF:-1 group-title="New",T SPORTS FHD
+http://103.35.108.249:8080/live/ontest1/ontest1/55.ts
+#EXTINF:-1 group-title="New",SONY TEN 1 HD
+http://103.35.108.249:8080/live/ontest1/ontest1/56.ts
+#EXTINF:-1 group-title="New",SONY TEN 2 HD
+http://103.35.108.249:8080/live/ontest1/ontest1/57.ts
+#EXTINF:-1 group-title="New",SONY TEN 3 HD
+http://103.35.108.249:8080/live/ontest1/ontest1/58.ts
+#EXTINF:-1 group-title="New",SONY TEN 5 HD
+http://103.35.108.249:8080/live/ontest1/ontest1/59.ts
+#EXTINF:-1 group-title="New",STAR SPORTS 1 HD
+http://103.35.108.249:8080/live/ontest1/ontest1/60.ts
+#EXTINF:-1 group-title="New",STAR SPORTS 2 HD
+http://103.35.108.249:8080/live/ontest1/ontest1/61.ts
+#EXTINF:-1 group-title="New",STAR SPORTS 2 HD HINDI
+http://103.35.108.249:8080/live/ontest1/ontest1/62.ts
+#EXTINF:-1 group-title="New",STAR SPORTS SL 1 HD
+http://103.35.108.249:8080/live/ontest1/ontest1/63.ts
+#EXTINF:-1 group-title="New",STAR SPORTS SL 2 HD
+http://103.35.108.249:8080/live/ontest1/ontest1/64.ts
+#EXTINF:-1 group-title="New",STAR GOLD ROMANCE
+http://103.35.108.249:8080/live/ontest1/ontest1/65.ts
+#EXTINF:-1 group-title="New",EUROSPORTS HD
+http://103.35.108.249:8080/live/ontest1/ontest1/66.ts
+#EXTINF:-1 group-title="New",A SPORTS HD
+http://103.35.108.249:8080/live/ontest1/ontest1/67.ts
+#EXTINF:-1 group-title="New",PTV SPORTS HD
+http://103.35.108.249:8080/live/ontest1/ontest1/68.ts
+#EXTINF:-1 group-title="New",TNT SPORTS 1 HD
+http://103.35.108.249:8080/live/ontest1/ontest1/69.ts
+#EXTINF:-1 group-title="New",TNT SPORTS 2 HD
+http://103.35.108.249:8080/live/ontest1/ontest1/70.ts
+#EXTINF:-1 group-title="New",TNT SPORTS 3 HD
+http://103.35.108.249:8080/live/ontest1/ontest1/71.ts
+#EXTINF:-1 group-title="New",TNT SPORTS 4 HD
+http://103.35.108.249:8080/live/ontest1/ontest1/72.ts
+#EXTINF:-1 group-title="New",WILLOW CRICKET 1 HD
+http://103.35.108.249:8080/live/ontest1/ontest1/73.ts
+#EXTINF:-1 group-title="New",WILLOW CRICKET 2 HD
+http://103.35.108.249:8080/live/ontest1/ontest1/74.ts
+#EXTINF:-1 group-title="New",SKY SPORTS CRICKET HD
+http://103.35.108.249:8080/live/ontest1/ontest1/75.ts
+#EXTINF:-1 group-title="New",SKY SPORTS GOLF HD
+http://103.35.108.249:8080/live/ontest1/ontest1/76.ts
+#EXTINF:-1 group-title="New",NBC GOLF HD
+http://103.35.108.249:8080/live/ontest1/ontest1/77.ts
+#EXTINF:-1 group-title="New",B4U MOVIES
+http://103.35.108.249:8080/live/ontest1/ontest1/78.ts
+#EXTINF:-1 group-title="New",BEIN SPORTS 1 ENG
+http://103.35.108.249:8080/live/ontest1/ontest1/79.ts
+#EXTINF:-1 group-title="New",BEIN SPORTS 1 ENG
+http://103.35.108.249:8080/live/ontest1/ontest1/80.ts
+#EXTINF:-1 group-title="New",24 GHANTA
+http://103.35.108.249:8080/live/ontest1/ontest1/81.ts
+#EXTINF:-1 group-title="New",ABP NEWS
+http://103.35.108.249:8080/live/ontest1/ontest1/82.ts
+#EXTINF:-1 group-title="New",GEO NEWS
+http://103.35.108.249:8080/live/ontest1/ontest1/83.ts
+#EXTINF:-1 group-title="New",ARY NEWS ASIA
+http://103.35.108.249:8080/live/ontest1/ontest1/84.ts
+#EXTINF:-1 group-title="New",AL JAZEERA NEWS
+http://103.35.108.249:8080/live/ontest1/ontest1/85.ts
+#EXTINF:-1 group-title="New",BBC WORLD
+http://103.35.108.249:8080/live/ontest1/ontest1/86.ts
+#EXTINF:-1 group-title="New",CNN INTERNATIONAL
+http://103.35.108.249:8080/live/ontest1/ontest1/87.ts
+#EXTINF:-1 group-title="New",CGTN NEWS
+http://103.35.108.249:8080/live/ontest1/ontest1/88.ts
+#EXTINF:-1 group-title="New",DW ENGLISH HD
+http://103.35.108.249:8080/live/ontest1/ontest1/89.ts
+#EXTINF:-1 group-title="New",DISCOVERY HD
+http://103.35.108.249:8080/live/ontest1/ontest1/90.ts
+#EXTINF:-1 group-title="New",NAT GEO HD
+http://103.35.108.249:8080/live/ontest1/ontest1/91.ts
+#EXTINF:-1 group-title="New",NAT GEO WILD HD
+http://103.35.108.249:8080/live/ontest1/ontest1/92.ts
+#EXTINF:-1 group-title="New",ANIMAL PLANET HD
+http://103.35.108.249:8080/live/ontest1/ontest1/93.ts
+#EXTINF:-1 group-title="New",SONY BBC EARTH HD
+http://103.35.108.249:8080/live/ontest1/ontest1/94.ts
+#EXTINF:-1 group-title="New",TRAVEL XP HD
+http://103.35.108.249:8080/live/ontest1/ontest1/95.ts
+#EXTINF:-1 group-title="New",HISTORY TV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/96.ts
+#EXTINF:-1 group-title="New",TLC HD
+http://103.35.108.249:8080/live/ontest1/ontest1/97.ts
+#EXTINF:-1 group-title="New",CARTOON NETWORK HD
+http://103.35.108.249:8080/live/ontest1/ontest1/98.ts
+#EXTINF:-1 group-title="New",NICK TV HD+
+http://103.35.108.249:8080/live/ontest1/ontest1/99.ts
+#EXTINF:-1 group-title="New",DISNEY INT. SD
+http://103.35.108.249:8080/live/ontest1/ontest1/100.ts
+#EXTINF:-1 group-title="New",CARTOON NETWORK SD
+http://103.35.108.249:8080/live/ontest1/ontest1/101.ts
+#EXTINF:-1 group-title="New",NICK SD
+http://103.35.108.249:8080/live/ontest1/ontest1/102.ts
+#EXTINF:-1 group-title="New",SONIC
+http://103.35.108.249:8080/live/ontest1/ontest1/103.ts
+#EXTINF:-1 group-title="New",POGO
+http://103.35.108.249:8080/live/ontest1/ontest1/104.ts
+#EXTINF:-1 group-title="New",NICK JUNIOR
+http://103.35.108.249:8080/live/ontest1/ontest1/105.ts
+#EXTINF:-1 group-title="New",HUNGAMA SD
+http://103.35.108.249:8080/live/ontest1/ontest1/106.ts
+#EXTINF:-1 group-title="New",DISCOVERY KIDS
+http://103.35.108.249:8080/live/ontest1/ontest1/107.ts
+#EXTINF:-1 group-title="New",DISNEY JUNIOR
+http://103.35.108.249:8080/live/ontest1/ontest1/108.ts
+#EXTINF:-1 group-title="New",SONY PIX HD
+http://103.35.108.249:8080/live/ontest1/ontest1/109.ts
+#EXTINF:-1 group-title="New",UNITE 8 SPORTS 2 HD
+http://103.35.108.249:8080/live/ontest1/ontest1/110.ts
+#EXTINF:-1 group-title="New",COLORS INFINITY HD
+http://103.35.108.249:8080/live/ontest1/ontest1/111.ts
+#EXTINF:-1 group-title="New",STAR MOVIES HD
+http://103.35.108.249:8080/live/ontest1/ontest1/112.ts
+#EXTINF:-1 group-title="New",STAR MOVIES SEL HD
+http://103.35.108.249:8080/live/ontest1/ontest1/113.ts
+#EXTINF:-1 group-title="New",MN+ HD
+http://103.35.108.249:8080/live/ontest1/ontest1/114.ts
+#EXTINF:-1 group-title="New",MOVIES NOW
+http://103.35.108.249:8080/live/ontest1/ontest1/115.ts
+#EXTINF:-1 group-title="New",UNITE 8 SPORTS 1 HD
+http://103.35.108.249:8080/live/ontest1/ontest1/116.ts
+#EXTINF:-1 group-title="New",& PRIVE HD
+http://103.35.108.249:8080/live/ontest1/ontest1/117.ts
+#EXTINF:-1 group-title="New",ROMEDY NOW
+http://103.35.108.249:8080/live/ontest1/ontest1/118.ts
+#EXTINF:-1 group-title="New",MNX
+http://103.35.108.249:8080/live/ontest1/ontest1/119.ts
+#EXTINF:-1 group-title="New",SANGEET BANGLA
+http://103.35.108.249:8080/live/ontest1/ontest1/120.ts
+#EXTINF:-1 group-title="New",9XM
+http://103.35.108.249:8080/live/ontest1/ontest1/121.ts
+#EXTINF:-1 group-title="New",B4U MUSIC
+http://103.35.108.249:8080/live/ontest1/ontest1/122.ts
+#EXTINF:-1 group-title="New",MTV INDIA HD
+http://103.35.108.249:8080/live/ontest1/ontest1/123.ts
+#EXTINF:-1 group-title="New",PEACE TV BANGALA HD
+http://103.35.108.249:8080/live/ontest1/ontest1/124.ts
+#EXTINF:-1 group-title="New",SAUDI QURAN
+http://103.35.108.249:8080/live/ontest1/ontest1/125.ts
+#EXTINF:-1 group-title="New",SAUDI SUNNAH
+http://103.35.108.249:8080/live/ontest1/ontest1/126.ts
+#EXTINF:-1 group-title="New",DISNEY CHANNELS
+http://103.35.108.249:8080/live/ontest1/ontest1/127.ts
+#EXTINF:-1 group-title="New",CHANNEL 9 HD
+http://103.35.108.249:8080/live/ontest1/ontest1/128.ts
+#EXTINF:-1 group-title="New",R.TV BANGALA NEWS
+http://103.35.108.249:8080/live/ontest1/ontest1/129.ts
+#EXTINF:-1 group-title="New",SONY SAB HD
+http://103.35.108.249:8080/live/ontest1/ontest1/130.ts
+#EXTINF:-1 group-title="New",AKASH 8
+http://103.35.108.249:8080/live/ontest1/ontest1/131.ts
+#EXTINF:-1 group-title="New",BIJOY TV
+http://103.35.108.249:8080/live/ontest1/ontest1/132.ts
+#EXTINF:-1 group-title="New",BTV NEWS HD
+http://103.35.108.249:8080/live/ontest1/ontest1/133.ts
+#EXTINF:-1 group-title="New",SAMAA TV
+http://103.35.108.249:8080/live/ontest1/ontest1/134.ts
+#EXTINF:-1 group-title="New",HUM TV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/135.ts
+#EXTINF:-1 group-title="New",AAJ TAK
+http://103.35.108.249:8080/live/ontest1/ontest1/136.ts
+#EXTINF:-1 group-title="New",NDTV
+http://103.35.108.249:8080/live/ontest1/ontest1/137.ts
+#EXTINF:-1 group-title="New",NDTV INDIA
+http://103.35.108.249:8080/live/ontest1/ontest1/138.ts
+#EXTINF:-1 group-title="New",CHANNEL S
+http://103.35.108.249:8080/live/ontest1/ontest1/139.ts
+#EXTINF:-1 group-title="New",DISCOVERY SCIENCE
+http://103.35.108.249:8080/live/ontest1/ontest1/140.ts
+#EXTINF:-1 group-title="New",ID DISCOVERY
+http://103.35.108.249:8080/live/ontest1/ontest1/141.ts
+#EXTINF:-1 group-title="New",MADANI TV
+http://103.35.108.249:8080/live/ontest1/ontest1/142.ts
+#EXTINF:-1 group-title="New",GLOBAL TV
+http://103.35.108.249:8080/live/ontest1/ontest1/143.ts
+#EXTINF:-1 group-title="New",NEXUS TV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/144.ts
+#EXTINF:-1 group-title="New",ZEE NEWS HD
+http://103.35.108.249:8080/live/ontest1/ontest1/145.ts
+#EXTINF:-1 group-title="New",GEO SUPER SPORTS HD
+http://103.35.108.249:8080/live/ontest1/ontest1/146.ts
+#EXTINF:-1 group-title="New",SKY SPORTS PRIMIER LEAGUE
+http://103.35.108.249:8080/live/ontest1/ontest1/147.ts
+#EXTINF:-1 group-title="New",TEN CRICKET HD
+http://103.35.108.249:8080/live/ontest1/ontest1/148.ts
+#EXTINF:-1 group-title="New",STAR SPORTS 1 HD HINDI
+http://103.35.108.249:8080/live/ontest1/ontest1/149.ts
+#EXTINF:-1 group-title="New",SANGSAD TV
+http://103.35.108.249:8080/live/ontest1/ontest1/150.ts
+#EXTINF:-1 group-title="New",TEN SPORTS HD
+http://103.35.108.249:8080/live/ontest1/ontest1/151.ts
+#EXTINF:-1 group-title="New",GREEN TV PAKISTAN
+http://103.35.108.249:8080/live/ontest1/ontest1/152.ts
+#EXTINF:-1 group-title="New",IQRA BANGLA
+http://103.35.108.249:8080/live/ontest1/ontest1/153.ts
+#EXTINF:-1 group-title="New",SUPER CRICKET HD
+http://103.35.108.249:8080/live/ontest1/ontest1/154.ts
+#EXTINF:-1 group-title="New",MUSIC INDIA
+http://103.35.108.249:8080/live/ontest1/ontest1/155.ts
+#EXTINF:-1 group-title="New",BEIN SPORTS HD USA
+http://103.35.108.249:8080/live/ontest1/ontest1/156.ts
+#EXTINF:-1 group-title="New",CHANNEL 1
+http://103.35.108.249:8080/live/ontest1/ontest1/157.ts
+#EXTINF:-1 group-title="New",COLOR BANGALA CINEMA
+http://103.35.108.249:8080/live/ontest1/ontest1/158.ts
+#EXTINF:-1 group-title="New",STAR NEWS HD
+http://103.35.108.249:8080/live/ontest1/ontest1/159.ts
