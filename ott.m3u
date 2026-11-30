@@ -592,28 +592,28 @@ http://103.69.151.144:8080/hls/62-arydigital/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHLx_6cIK3BjsB2zpLwWjt1o9NZd3j4iGgUKg2GhC1Ew&s=10" group-title="Jadoo", Zing
 http://103.69.151.144:8080/hls/78-zing/playlist.m3u8
 
-#=============BEIN Sports==========
+#=============isp==========
 
-#EXTINF:-1 group-title="BEIN SPORTS", BEIN SPORTS 1 HD
-http://main.light-ott.net:80/play/live.php?mac=00:1B:79:4A:54:2C&stream=985127&extension=ts
-
-#EXTINF:-1 group-title="BEIN SPORTS", BEIN SPORTS 2 HD
-http://main.light-ott.net:80/play/live.php?mac=00:1B:79:4A:54:2C&stream=985128&extension=ts
-
-#EXTINF:-1 group-title="BEIN SPORTS", BEIN SPORTS 3 HD
-http://main.light-ott.net:80/play/live.php?mac=00:1B:79:4A:54:2C&stream=985129&extension=ts
-
-#EXTINF:-1 group-title="BEIN SPORTS", BEIN SPORTS 4 HD
-http://main.light-ott.net:80/play/live.php?mac=00:1B:79:4A:54:2C&stream=985130&extension=ts
-
-#EXTINF:-1 group-title="BEIN SPORTS", BEIN SPORTS 5 HD
-http://main.light-ott.net:80/play/live.php?mac=00:1B:79:4A:54:2C&stream=985131&extension=ts
-
-#EXTINF:-1 group-title="BEIN SPORTS", BEIN SPORTS 6 HD
-http://main.light-ott.net:80/play/live.php?mac=00:1B:79:4A:54:2C&stream=985132&extension=ts
-
-#EXTINF:-1 group-title="BEIN SPORTS",BEIN SPORTS 7 HD
-http://main.light-ott.net:80/play/live.php?mac=00:1B:79:4A:54:2C&stream=242261&extension=tss
-
+#EXTINF:-1 group-title="ISP",BTV National HD
+http://103.35.108.249:8080/live/ontest1/ontest1/1.ts
+#EXTINF:-1 group-title="ISP", ATN ISP
+http://103.35.108.249:8080/live/ontest1/ontest1/2.ts
+#EXTINF:-1 group-title="ISP",BTV CHATTAGRAM
+http://103.35.108.249:8080/live/ontest1/ontest1/3.ts
+#EXTINF:-1 group-title="ISP",CHANNEL I HD
+http://103.35.108.249:8080/live/ontest1/ontest1/4.ts
+#EXTINF:-1 group-title="ISP",EKUSHEY TV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/5.ts
+#EXTINF:-1 group-title="ISP",NTV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/6.ts
+#EXTINF:-1 group-title="ISP",RTV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/7.ts
+#EXTINF:-1 group-title="ISP",BOISHAKHI TV HD
+http://103.35.108.249:8080/live/ontest1/ontest1/8.ts
+#EXTINF:-1 group-title="ISP",ISP VISION
+http://103.35.108.249:8080/live/ontest1/ontest1/9.ts
+#EXTINF:-1 group-title="ISP",DESH TV
+http://103.35.108.249:8080/live/ontest1/ontest1/10.ts
+#EXTINF:-1 group-title="ISP",MYTV HD
 
 
