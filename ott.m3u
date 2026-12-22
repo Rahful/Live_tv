@@ -128,9 +128,9 @@ https://tvsen7.aynaott.com/tsn2/index.m3u8
 #EXTINF:-1 tvg-id="019de785-39e4-74c7-9cdb-1427d9235bb6" tvg-name="TSN 3" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-19/images_905f151dfde79e14a2b9e7b934683ba6_playmist_tsn3_300.jpg" group-title="SPORTS",TSN 3
 https://tvsen7.aynaott.com/tsn3/index.m3u8
 #EXTINF:-1 tvg-id="019de785-39b9-7313-8fe1-ced68786a50b" tvg-name="Willow TV" tvg-logo="https://aimages.willow.tv/wlo_logo_200_200.jpg" group-title="SPORTS",Willow TV
-http://202.40.190.212:8080/live/ontest1/ontest1/73.ts
+https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p_5188606.ts
 #EXTINF:-1 tvg-id="019de785-39b9-7313-8fe1-ced68786a50b" tvg-name="Willow TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-13/images_b682a582e7041a8083aa53cefbe9546e_playmist_willow_sports_2.jpg" group-title="SPORTS",Willow TV_2
-http://202.40.190.212:8080/live/ontest1/ontest1/74.ts
+http://202.40.190.212:8080/live/ontest1/ontest1/73.ts
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmtnM0Lznz1iBnp9AjQETh1HXJ3LCMalP6jyxGCFuDUw&s=10" group-title="SPORTS",TEN SPORTS HD
 http://202.40.190.212:8080/live/ontest1/ontest1/151.ts
 #EXTINF:-1 tvg-id="ten_cricket_hd" tvg-name="Ten Cricket HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_02acdeae59c623909174fee5049a47ae_goplay_ten_ckt_logo.png" group-title="SPORTS",Ten Cricket HD
@@ -248,7 +248,7 @@ http://27.124.71.27/Willow_Extra/index.m3u8
 #EXTINF:-1 group-title="Bangla_Movie" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhggNJZryKZBOJMAqBatnlBb8ItdDnZqIhKeM-1r8KddQBlmR_mTjjOAVexXkuhN0Ca-dYR8Cw6Ce9rYUgHmXyA8SJys-4iyyjbtwQ4ng45gcLp0gP6GhTcRWXtyv52P-UIGrKk6BsDvpGeyI8JTmSFXRO2I-UqMJXrrZEEIKaJ23r4Py2QKEEzqrsG3A/s600/Nur_20251226_221542_0000.png",MeTV
 https://iptvbd.live/metv1080/1080.m3u8
 #EXTINF:-1 group-title="Bangla_Movie" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6HG2ByBPFRMc_cdjIApS0M4Iwac5sSGHeshdf3XhQaO3FzPTjac8BSumTxAbGWZOJ9E2Jnz11qriNrHhHFmgdzrhX57d6EmR769neGh7251qt12CT0efc2MxzOKAZFDCyqwqxTLscS3iP91xHLAydiHp0YCQIUYpYwC53CIKt8W2KyYnZ5h7JHOSOtA/s600/Nur_20251107_005218_0000.png",Zee Bangla Sonar
-http://premiumtvs.space/live/YqXTywueEV/damp2purchase/49615.ts
+https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z_720/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJl7uDNTzUf3YRyLrcINECag9Ke_Y4GuP3wvlqwpOLJg&s=10" group-title="Bangla_Movie",Bangla_Movie_1
 http://premiumtvs.space/live/YqXTywueEV/damp2purchase/136494.ts
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJl7uDNTzUf3YRyLrcINECag9Ke_Y4GuP3wvlqwpOLJg&s=10" group-title="Bangla_Movie",Bangla_Movie_2
@@ -270,7 +270,7 @@ http://premiumtvs.space/live/YqXTywueEV/damp2purchase/136500.ts
 http://202.40.190.212:8080/live/ontest1/ontest1/115.ts
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Ns62bY2/2021-04-22-10-24-01.pnga" group-title="English Movie",Star Movies HD
 http://premiumtvs.space/live/YqXTywueEV/damp2purchase/979.ts
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Ns62bY2/2021-04-22-10-24-01.png" group-title="English Movie",MN + HD
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVBNgx5fbygXZQEPgtt5LsctIj63LKoYqilb1QF-fBEg&s=10" group-title="English Movie",MN + HD
 http://premiumtvs.space/live/YqXTywueEV/damp2purchase/9383.ts
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWhBcjWSMu3H62nyOiL0Yi8sQDhQNWZkdxEPFwJkJ1ww&s=10" group-title="English Movie", Star Movies Select HD
 http://premiumtvs.space/live/YqXTywueEV/damp2purchase/218.ts
